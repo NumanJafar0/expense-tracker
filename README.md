@@ -27,7 +27,7 @@ Made by **Numan Jafar**.
 
 ## Download
 
-Get the latest **Expense-Tracker-Setup.exe** from the [**Releases page**](../../releases/latest), run it and follow the wizard.
+Get the latest **Expense-Tracker-Setup.exe** from the [**Releases page**](https://github.com/NumanJafar0/expense-tracker/releases/latest), run it and follow the wizard.
 
 ### "Windows protected your PC"
 
@@ -50,7 +50,7 @@ Requirements: **Windows 10/11 (64-bit)**, **Python 3.12 or newer** (tested with 
 **[Inno Setup 6](https://jrsoftware.org/isdl.php)** for the installer (`winget install JRSoftware.InnoSetup`).
 
 ```bat
-git clone <this repository>
+git clone https://github.com/NumanJafar0/expense-tracker.git
 cd expense-tracker
 build.bat
 ```

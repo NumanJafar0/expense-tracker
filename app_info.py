@@ -13,4 +13,4 @@ COPYRIGHT_YEAR = "2026"
 COPYRIGHT = f"© {COPYRIGHT_YEAR} {AUTHOR}"
 
 # >>> Fill in your GitHub repository link here (shown in the About dialog and in Settings → Apps). <<<
-GITHUB_URL = "https://github.com/YOUR-GITHUB-USERNAME/expense-tracker"
+GITHUB_URL = "https://github.com/NumanJafar0/expense-tracker"
