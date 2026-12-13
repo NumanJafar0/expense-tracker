@@ -1,14 +1,24 @@
 # Screenshots
 
-The images here are placeholders made from **sample data** (`tools\sample_data.py --screenshots docs\screenshots`).
-Replace them with nicer captures when you like, using the same file names. **Always use sample data, never your real expenses.**
+All screenshots use **sample data**, never real expenses.
+
+| File | What it shows | How it is made |
+|------|---------------|----------------|
+| `main-window.png` | The main window with the day-by-day expense list | `tools\sample_data.py --screenshots docs\screenshots` |
+| `about.png` | The About dialog | same command |
+
+Regenerate both (uses a temporary sample database):
+
+```bat
+.venv\Scripts\python tools\sample_data.py --screenshots docs\screenshots
+```
+
+## Optional, taken by hand
+
+These are not in the README yet. To add them, capture the window with **Win + Shift + S** → Window mode,
+save it here with the name below, and add it to the README's Screenshots table.
 
 | File | What to capture |
 |------|-----------------|
-| `main-window.png` | The main window with sample data: summary cards, the form and the expense history. |
-| `about.png` | The About dialog (click **ⓘ About**). |
-| `installer.png` | The installer's Welcome page (shows "Made by Numan Jafar"). |
-| `apps-entry.png` | Settings → Apps → Installed apps, showing Expense Tracker with publisher Numan Jafar. |
-
-To open the app on sample data: `.venv\Scripts\python tools\sample_data.py`
-Capture a window with **Win + Shift + S** → Window mode.
+| `installer.png` | Run the setup file and capture the Welcome page (shows "Made by Numan Jafar"), then click Cancel. |
+| `apps-entry.png` | Settings → Apps → Installed apps, search "Expense", capture the entry showing publisher Numan Jafar. |
