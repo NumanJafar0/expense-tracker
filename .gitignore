@@ -1,0 +1,32 @@
+# Build output
+dist/
+build/
+release/
+*.spec
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Personal data: never commit real expenses, backups, settings or logs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backups/
+settings.ini
+error.log
+.app.lock
+*.csv
+
+# Test output
+expense-test-*/
+test-output/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
